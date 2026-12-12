@@ -35,6 +35,7 @@ Dominio: https://www.lucasfranchi.com.ar
 ## Reglas de trabajo
 
 - **Cada push a `main` publica el sitio en vivo.** Antes de cada push, confirmar con el usuario.
+- Desde el 12/12/2026 también se trabaja desde la nube (Claude, pedido desde el iPhone, directo sobre GitHub) con la Mac apagada. Al abrir una sesión en la Mac, bajar primero lo último de GitHub.
 - **Cuenta de GitHub:** este repo usa solo la cuenta `franchiferrari-byte`, configurada a nivel del repo en `.git/config`. No tiene relación con la cuenta `Digitalprop` (la principal de `gh` en esta Mac): no cambiarla ni usarla acá.
 - **Nunca** poner en `js/config.js` (ni en ningún archivo) la clave `service_role`/secret de Supabase ni contraseñas: todo lo de este repo es público.
 - Todo dato que venga de la base y se inserte en HTML pasa por `esc()` para evitar XSS.
